@@ -1,0 +1,4 @@
+interface:
+  display_name: "可研与预算编制"
+  short_description: "按项目模板局部修订可研与预算，保留固定内容，统一文风、结构、格式和费用口径"
+  default_prompt: "用 $feasibility-report 按本项目资料和模板编写或修订可研及预算，保留指定内容，沿用可研文风与章节逻辑，按需调研并核对格式、费用和表文一致性。"
